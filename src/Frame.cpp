@@ -42,6 +42,15 @@ string Frame::getFrameElement(int index) const{
 }
 
 /**
+ * Accessor for a given index in the frameElementDefinitions array.
+ * @param index Index of the frame element definition
+ * @return The frame element definition at position index in the frameElementDefinitions array
+ */
+string Frame::getFrameElementDefinition(int index) const{
+    return frameElementDefinitions.at(index);
+}
+
+/**
  * Returns number of lexical units in the current frame
  * @return Number of lexical units in the current frame
  */
@@ -76,7 +85,9 @@ void Frame::addLexicalUnit(const string& lexicalUnit) {
 /**
  * Adds a new frame element to the current frame
  * @param frameElement Frame element to be added
+ * @param frameElementDefinition Definition of the frame element to be added
  */
-void Frame::addFrameElement(const string& frameElement) {
+void Frame::addFrameElement(const string& frameElement, const string& frameElementDefinition) {
     frameElements.emplace_back(frameElement);
+    frameElementDefinitions.emplace_back(frameElementDefinition);
 }

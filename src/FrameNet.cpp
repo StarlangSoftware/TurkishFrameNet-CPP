@@ -25,7 +25,7 @@ FrameNet::FrameNet() {
         XmlElement* frameElements = lexicalUnits->getNextSibling();
         XmlElement* frameElement = frameElements->getFirstChild();
         while (frameElement != nullptr){
-            currentFrame.addFrameElement(frameElement->getPcData());
+            currentFrame.addFrameElement(frameElement->getPcData(), frameElement->getAttributeValue("definition"));
             frameElement = frameElement->getNextSibling();
         }
         frames.emplace_back(currentFrame);
