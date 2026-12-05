@@ -7,7 +7,7 @@ from conan.tools.files import copy
 
 class FrameNetConan(ConanFile):
     name = "frame_net"
-    version = "1.0.0"
+    version = "1.0.1"
     requires = ["xml_parser/1.0.0", "util/1.0.0"]
     license = "GPL License"
     author = "Olcay Taner Yildiz olcay.yildiz@ozyegin.edu.tr"
